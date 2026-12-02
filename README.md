@@ -10,7 +10,7 @@ This repository will contain all my public project submissions as I work through
 
 ### <br>Intermediate HTML & CSS -
 
-- **sign-up form** (Forms): [./sign-up-form](https://zzelitt.github.io/odin-project/sign-up-form/index.html)
+- **sign-up form** (Forms): [./sign-up-form](https://zzelitt.github.io/odin-projects/sign-up-form/index.html)
 <br>
 
 ---
@@ -25,13 +25,13 @@ This repository will contain all my public project submissions as I work through
 **Live:** [zzelitt.github.io/sketchpix](https://zzelitt.github.io/sketchpix/) <br>
 **Repo:** [../sketchpix](https://github.com/zzelitt/sketchpix)
 
-- **Rock-paper-scissors** (JavaScript basics): [./rock-paper-scissors](https://zzelitt.github.io/odin-project/rock-paper-scissors/index.html) <br>
+- **Rock-paper-scissors** (JavaScript basics): [./rock-paper-scissors](https://zzelitt.github.io/odin-projects/rock-paper-scissors/index.html) <br>
 Rock paper scissors game on a website.
 
-- **rooted.** (Flexbox - Landing Page): [./landing-page](https://zzelitt.github.io/odin-project/landing-page/index.html) <br>
+- **rooted.** (Flexbox - Landing Page): [./landing-page](https://zzelitt.github.io/odin-projects/landing-page/index.html) <br>
 Website Landing page that contains flexboxes.
 
-- **Recipes** (HTML Foundations & CSS Foundations): [./recipes](https://zzelitt.github.io/odin-project/recipes/index.html) <br>
+- **Recipes** (HTML Foundations & CSS Foundations): [./recipes](https://zzelitt.github.io/odin-projects/recipes/index.html) <br>
 A simple website with a homepage and several linked recipe pages.
 <br>
 
