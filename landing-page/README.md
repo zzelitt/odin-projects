@@ -1,6 +1,6 @@
 # Landing Page - rooted.
 
-**Live deployment:** [./odin-landing-page](https://zzelitt.github.io/odin-project/odin-landing-page/index.html)
+**Live deployment:** [./odin-landing-page](https://zzelitt.github.io/odin-projects/landing-page/index.html)
 
 ---
 
