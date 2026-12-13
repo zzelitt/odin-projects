@@ -10,6 +10,10 @@ This repository will contain all my public project submissions as I work through
 
 ### <br>Intermediate HTML & CSS -
 
+- **Dashboard** (CSS Grid): <br>
+**Live:** https://zzelitt.github.io/Dashboard <br>
+**Repo:** [../Dashboard](https://github.com/zzelitt/Dashboard)
+
 - **sign-up form** (Forms): [./sign-up-form](https://zzelitt.github.io/odin-projects/sign-up-form/index.html)
 <br>
 
