@@ -1,0 +1,347 @@
+* {
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'LEMONMILK';
+    src: url(./assets/fonts/LEMONMILK-Regular.woff2);
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'Coolvetica';
+    src: url('./assets/fonts/Coolvetica-Regular.woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MADETOMMY-med';
+    src: url('./assets/fonts/MADETOMMY-Medium.woff2');
+    font-display: swap;
+}
+
+@font-face {
+    font-family: 'MADETOMMY-reg';
+    src: url('./assets/fonts/MADETOMMY.woff2');
+    font-display: swap;
+}
+
+:root {
+    --primary-color: #2F7D5B;
+    --accent-color: #F2A541;
+    --ink-color: #17382D;
+    --soft-color: #CDEBDD;
+    --background-color: #F3FAF6;
+    --navbar-color: #E1F1E8;
+    --theme-opp: black;
+    --shadow-color: rgba(23, 56, 45, 0.15);
+}
+
+body {
+    background-color: var(--background-color);
+}
+
+.container {
+    display: grid;
+    grid-template-rows: auto 1fr;
+}
+
+nav {
+    background-color: var(--navbar-color);
+}
+
+main {
+    padding: calc((3vw + 3vh)/2);
+}
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(--ink-color);
+    padding: calc((2.5vw + 2.5vh)/2) calc((5vw + 5vh)/2);
+}
+
+.header .logo-text {
+    font-family: 'MADETOMMY-med';
+    font-size: clamp(2.25rem, calc((4vw + 4vh)/2), 3rem);
+}
+
+.add-button {
+    display: inline-block;
+    transition: scale 0.2s ease-in-out;
+}
+
+.add-button:hover,
+.add-button:active,
+.add-button:focus {
+    cursor: pointer;
+    scale: 1.2;
+}
+
+.add-button svg {
+    display: block;
+    width: 30px;
+    height: 30px;
+    fill: var(--ink-color);
+}
+
+.add-button svg:last-child {
+    display: none;
+}
+
+.add-button:hover svg:first-child {
+    display: none;
+}
+
+.add-button:hover svg:last-child {
+    display: block;
+}
+
+.add-button:hover svg {
+    fill: var(--primary-color);
+}
+
+.header a {
+    color: var(--ink-color);
+    text-decoration: none;
+    background-image: linear-gradient(var(--ink-color), var(--ink-color));
+    background-size: 0% 0.1em;
+    background-position-y: 100%;
+    background-position-x: 50%;
+    background-repeat: no-repeat;
+    transition: background-size 0.2s ease-in-out;
+    padding-bottom: 2px;
+}
+
+.header a:hover,
+.header a:focus,
+.header a:active {
+    background-size: 100% 0.1em;
+}
+
+.book-display {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(100px, 325px));
+    gap: 30px;
+    padding: 2vh 2vw;
+    align-items: center;
+}
+
+.book-display div {
+    font-family: 'MADETOMMY-reg';
+    font-size: 1.2rem;
+}
+
+.book-display > * {
+    padding: 25px;
+    border-radius: 20px;
+    border-top-left-radius: 6px;
+    border-bottom-left-radius: 6px;
+    border: 1px solid var(--navbar-color);
+    border-left: 5px solid var(--primary-color);
+    box-shadow: 0 0 10px 4px var(--shadow-color);
+}
+
+.status-1 svg, .status-0 svg {
+    height: 20px;
+}
+
+.book-display .status-1,
+.book-display .status-0 {
+    font-family: 'LEMONMILK';
+    font-size: 1.025rem;
+    letter-spacing: 4px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+
+.status-1 svg {
+    fill: var(--accent-color);
+}
+
+.book-actions {
+    display: flex;
+    justify-content: end;
+    gap: 20px;
+    align-items: center;
+}
+
+.status-1 ~ .book-actions svg {
+    fill: var(--accent-color);
+}
+
+.status-1 ~ .book-actions .book-remove:hover svg,
+.status-1 ~ .book-actions .book-status:hover svg {
+    fill: var(--background-color);
+}
+
+.status-0 ~ .book-actions .book-remove:hover svg,
+.status-0 ~ .book-actions .book-status:hover svg {
+    fill: var(--accent-color);
+}
+
+.status-0 ~ .book-actions svg {
+    fill: var(--primary-color);
+}
+
+.book-remove svg {
+    display: block;
+    height: 25px;
+}
+
+.book-remove:hover,
+.book-remove:active,
+.book-remove:focus {
+    cursor: pointer;
+    scale: 1.2;
+}
+
+.book-status svg {
+    display: block;
+}
+
+.book-status:hover,
+.book-status:active,
+.book-status:focus {
+    cursor: pointer;
+}
+
+.book-status svg:last-child {
+    display: none;
+}
+
+.book-status:hover svg:first-child {
+    display: none;
+}
+
+.book-status:hover svg:last-child {
+    display: block;
+}
+
+.close-button svg:last-child {
+    display: none;
+}
+
+.close-button {
+    margin-left: 30px;
+}
+
+.close-button:hover,
+.close-button:active,
+.close-button:focus {
+    cursor: pointer;
+}
+
+.close-button svg {
+    display: block;
+    height: 25px;
+    width: 25px;
+    fill: var(--ink-color);
+}
+
+.close-button:hover svg:first-child {
+    display: none;
+}
+
+.close-button:hover svg:last-child {
+    display: block;
+}
+
+dialog {
+    margin: auto;
+}
+
+.dialog-content {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    grid-template-areas:
+    'header close'
+    'line line'
+    'form form';
+    gap: 20px;
+    align-items: center;
+    color: var(--primary-color);
+    font-family: 'MADETOMMY-med';
+}
+
+.dialog-content h2 {
+    grid-area: header;
+}
+
+.dialog-content .close-button {
+    grid-area: close;
+}
+
+.dialog-content hr {
+    grid-area: line;
+}
+
+.dialog-content form {
+    grid-area: form;
+}
+
+hr {
+    display: block;
+    height: 1px;
+    border: 0;
+    border-top: 2px solid var(--ink-color);
+    margin-top: -10px;
+    width: 100%;
+}
+
+form {
+    color: var(--ink-color);
+    display: grid;
+    grid-template-rows: repeat(5, 1fr);
+    font-size: 1.1rem;
+    letter-spacing: 2px;
+}
+
+.title-name, .author-name,
+.page-num {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin: 10px;
+    justify-content: center;
+}
+
+.status {
+    margin: auto;
+    margin-top: 5px;
+    display: flex;
+    gap: 10px;
+}
+
+.submit-btn {
+    justify-self: center;
+}
+
+.submit-btn button {
+    padding: 10px 20px;
+    margin-top: -35px;
+    font-size: 1.1rem;
+    font-family: 'Coolvetica';
+    letter-spacing: 2px;
+    border: none;
+    background-color: var(--accent-color);
+    box-shadow: 0 0 8px 1px var(--shadow-color);
+    transition: scale .2s;
+}
+
+.submit-btn button:hover {
+    translate: -1px -3px;
+    scale: 1.1;
+    cursor: pointer;
+    box-shadow: 3px 3px 10px 1px var(--shadow-color);
+}
+
+@media(max-width: 766px){
+    .book-display {
+        grid-template-columns: 1fr;
+    }
+}

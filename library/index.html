@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Library</title>
+	<link rel="stylesheet" href="./styles.css">
+	<script src="./script.js" defer></script>
+</head>
+<body>
+    <section class="container">
+        <nav>
+            <div class="header">
+                <div class="logo-text">Library</div>
+                <div class="nav-button">
+                    <div class="add-button">
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="30px" width="30px" fill="#e3e3e3">
+                            <title>Add new book</title><path d="M11,17h2V13h4V11H13V7H11v4H7v2h4v4Zm1,5q-2.07,0-3.9-0.79q-1.82-0.79-3.17-2.14Q3.58,17.73 2.79,15.9T2,12Q2,9.92 2.79,8.1Q3.58,6.27 4.93,4.93Q6.28,3.57 8.1,2.79Q9.93,2 12,2t3.9,0.79t3.17,2.14q1.35,1.35 2.14,3.17Q22,9.92 22,12t-0.79,3.9t-2.14,3.17q-1.35,1.35-3.17,2.14T12,22Zm0-2q3.35,0 5.68-2.32T20,12T17.68,6.32T12,4T6.33,6.32T4,12t2.33,5.68T12,20Zm0-8Z"/>
+                        </svg>
+                        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                            <title>Add new book</title><path d="M17,13H13V17H11V13H7V11H11V7H13V11H17M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2Z" />
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <main>
+            <section class="book-display"></section>
+        </main>
+    </section>
+
+    <dialog>
+        <div class="dialog-content">
+            <h2>Add a new Book</h2>
+            <div class="close-button">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <title>Close</title><path d="M12,20C7.59,20 4,16.41 4,12C4,7.59 7.59,4 12,4C16.41,4 20,7.59 20,12C20,16.41 16.41,20 12,20M12,2C6.47,2 2,6.47 2,12C2,17.53 6.47,22 12,22C17.53,22 22,17.53 22,12C22,6.47 17.53,2 12,2M14.59,8L12,10.59L9.41,8L8,9.41L10.59,12L8,14.59L9.41,16L12,13.41L14.59,16L16,14.59L13.41,12L16,9.41L14.59,8Z" />
+                </svg>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <title>Close</title><path d="M12,2C17.53,2 22,6.47 22,12C22,17.53 17.53,22 12,22C6.47,22 2,17.53 2,12C2,6.47 6.47,2 12,2M15.59,7L12,10.59L8.41,7L7,8.41L10.59,12L7,15.59L8.41,17L12,13.41L15.59,17L17,15.59L13.41,12L17,8.41L15.59,7Z" />
+                </svg>
+            </div>
+            <hr/>
+
+            <form id="form">
+                <div class="title-name">
+                    <label for="title">Title*</label>
+                    <input type="text" id="title" name="title" placeholder="Frankenstein" required>
+                </div>
+                <div class="author-name">
+                    <label for="author">Author*</label>
+                    <input type="text" id="author" name="author" placeholder="Mary Shelley" required>
+                </div>
+                <div class="page-num">
+                    <label for="pages">Pages*</label>
+                    <input type="number" id="pages" name="pages" placeholder="280" required>
+                </div>
+                <div class="status">
+                    <input type="checkbox" id="read-status" name="read-status">
+                    <label for="read-status">I've Read this book</label>
+                </div>
+                <div class="submit-btn">
+                    <button type="submit">Add Book</button>
+                </div>
+            </form>
+        </div>
+    </dialog>
+</body>
+</html>
