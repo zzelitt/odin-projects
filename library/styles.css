@@ -446,7 +446,7 @@ form input:focus, form input:active {
     color: var(--background-color);
 }
 
-@media(max-width: 766px){
+@media(max-width: 1131px){
     .book-display {
         grid-template-columns: 1fr;
     }
