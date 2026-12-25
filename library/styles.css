@@ -91,8 +91,8 @@ main {
 }
 
 .theme-switch svg {
-    height: 35px;
-    width: 35px;
+    height: clamp(35px, calc((5vw + 5vh)/2), 55px);
+    width: clamp(35px, calc((5vw + 5vh)/2), 55px);
     fill: var(--ink-color);
     display: block;
     transition: scale 0.25s ease-in-out;
@@ -131,8 +131,8 @@ main {
 
 .add-button svg {
     display: block;
-    width: 40px;
-    height: 40px;
+    width: clamp(40px, calc((5vw + 5vh)/2), 60px);
+    height: clamp(40px, calc((5vw + 5vh)/2), 60px);
     fill: var(--ink-color);
 }
 
@@ -172,7 +172,7 @@ main {
 
 .book-display {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(100px, 400px));
+    grid-template-columns: repeat(auto-fit, minmax(100px, 500px));
     gap: 30px;
     padding: 2vh 2vw;
     align-items: center;
@@ -180,7 +180,7 @@ main {
 
 .book-display div {
     font-family: 'MADETOMMY-reg';
-    font-size: calc((3vw + 3vh)/2);
+    font-size: calc((2.5vw + 2.5vh)/2);
 }
 
 .book-display > * {
@@ -206,7 +206,7 @@ main {
 .book-display .status-1,
 .book-display .status-0 {
     font-family: 'LEMONMILK';
-    font-size: clamp(1.025rem, calc((2.5vw + 2.5vh)/2), 2rem);
+    font-size: clamp(1.025rem, calc((2.5vw + 2.5vh)/2), 1.5rem);
     letter-spacing: 4px;
     display: flex;
     align-items: center;
@@ -249,7 +249,8 @@ main {
 
 .book-remove svg {
     display: block;
-    height: 25px;
+    height: clamp(20px, calc((3vw + 3vh)/2), 40px);
+    width: clamp(20px, calc((3vw + 3vh)/2), 40px);
 }
 
 .book-remove {
@@ -265,6 +266,8 @@ main {
 
 .book-status svg {
     display: block;
+    height: clamp(20px, calc((3vw + 3vh)/2), 40px);
+    width: clamp(20px, calc((3vw + 3vh)/2), 40px);
 }
 
 .book-status:hover,
@@ -301,8 +304,8 @@ main {
 
 .close-button svg {
     display: block;
-    height: 25px;
-    width: 25px;
+    height: clamp(25px, calc((2vw + 2vh)/2), 50px);
+    width: clamp(25px, calc((2vw + 2vh)/2), 50px);
     fill: var(--ink-color);
 }
 
@@ -341,6 +344,7 @@ dialog {
 
 .dialog-content h2 {
     grid-area: header;
+    font-size: clamp(1.5rem, calc((3vw + 3vh)/2), 2.8rem);
 }
 
 .dialog-content .close-button {
@@ -372,13 +376,17 @@ form {
     letter-spacing: 2px;
 }
 
+form label {
+    font-size: clamp(1.5rem, calc((1.5vw + 1.5vh)/2), 2.25rem);
+}
+
 form .title-name input,
 form .author-name input,
 form .page-num input {
     border: 2px solid var(--theme-opp);
     padding: 8px;
     border-radius: 10px;
-    font-size: 1.05rem;
+    font-size: clamp(1.025rem, calc((2vw + 2vh)/2), 2rem);
     font-family: 'MADETOMMY-reg';
     box-shadow: 2px 2px 10px 2px var(--shadow-color);
     color: black;
@@ -412,7 +420,7 @@ form input:focus, form input:active {
 .submit-btn button {
     padding: 10px 20px;
     margin-top: -35px;
-    font-size: 1.1rem;
+    font-size: clamp(1.1rem, calc((2vw + 2vh)/2), 2rem);
     font-family: 'Coolvetica';
     letter-spacing: 2px;
     border: none;
