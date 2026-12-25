@@ -337,6 +337,7 @@ dialog {
     'line line'
     'form form';
     gap: 20px;
+    justify-content: space-around;
     align-items: center;
     color: var(--primary-color);
     font-family: 'MADETOMMY-med';
