@@ -36,10 +36,26 @@
     --navbar-color: #E1F1E8;
     --theme-opp: black;
     --shadow-color: rgba(23, 56, 45, 0.15);
+    --theme-rel: white;
+}
+
+.dark-mode {
+    --primary-color: #4FC08D;
+    --accent-color: #B86E00;
+    --ink-color: #E3F1E9;
+    --background-color: #0F1C17;
+    --navbar-color: #142720;
+    --soft-color: #1B3027;
+    --border-color: #28443A;
+    --shadow-color: rgba(0, 0, 0, 0.45);
+    --theme-opp: white;
+    --theme-rel: black;
+    color: white;
 }
 
 body {
     background-color: var(--background-color);
+    transition: 0.15s;
 }
 
 .container {
@@ -65,11 +81,44 @@ main {
 
 .header .logo-text {
     font-family: 'MADETOMMY-med';
-    font-size: clamp(2.25rem, calc((4vw + 4vh)/2), 3rem);
+    font-size: clamp(2.25rem, calc((4vw + 4vh)/2), 3.5rem);
+}
+
+.nav-button {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.theme-switch svg {
+    height: 35px;
+    width: 35px;
+    fill: var(--ink-color);
+    display: block;
+    transition: scale 0.25s ease-in-out;
+}
+
+.theme-switch:hover svg,
+.theme-switch:active svg,
+.theme-switch:focus svg {
+    fill: var(--primary-color);
+    cursor: pointer;
+    scale: 1.2;
+}
+
+.theme-switch svg:last-child {
+    display: none;
+}
+
+.dark-mode .theme-switch svg:first-child {
+    display: none;
+}
+
+.dark-mode .theme-switch svg:last-child {
+    display: block;
 }
 
 .add-button {
-    display: inline-block;
     transition: scale 0.2s ease-in-out;
 }
 
@@ -82,8 +131,8 @@ main {
 
 .add-button svg {
     display: block;
-    width: 30px;
-    height: 30px;
+    width: 40px;
+    height: 40px;
     fill: var(--ink-color);
 }
 
@@ -123,7 +172,7 @@ main {
 
 .book-display {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(100px, 325px));
+    grid-template-columns: repeat(auto-fit, minmax(100px, 400px));
     gap: 30px;
     padding: 2vh 2vw;
     align-items: center;
@@ -131,7 +180,7 @@ main {
 
 .book-display div {
     font-family: 'MADETOMMY-reg';
-    font-size: 1.2rem;
+    font-size: calc((3vw + 3vh)/2);
 }
 
 .book-display > * {
@@ -142,6 +191,12 @@ main {
     border: 1px solid var(--navbar-color);
     border-left: 5px solid var(--primary-color);
     box-shadow: 0 0 10px 4px var(--shadow-color);
+    transition: translate 0.25s;
+}
+
+.book-display > *:hover {
+    translate: -5px -5px;
+    box-shadow: 5px 5px 20px 6px var(--shadow-color);
 }
 
 .status-1 svg, .status-0 svg {
@@ -151,7 +206,7 @@ main {
 .book-display .status-1,
 .book-display .status-0 {
     font-family: 'LEMONMILK';
-    font-size: 1.025rem;
+    font-size: clamp(1.025rem, calc((2.5vw + 2.5vh)/2), 2rem);
     letter-spacing: 4px;
     display: flex;
     align-items: center;
@@ -161,6 +216,10 @@ main {
 
 .status-1 svg {
     fill: var(--accent-color);
+}
+
+.status-0 svg {
+    fill: var(--theme-opp);
 }
 
 .book-actions {
@@ -191,6 +250,10 @@ main {
 .book-remove svg {
     display: block;
     height: 25px;
+}
+
+.book-remove {
+    transition: scale 0.25s;
 }
 
 .book-remove:hover,
@@ -243,6 +306,10 @@ main {
     fill: var(--ink-color);
 }
 
+.close-button:hover svg {
+    fill: var(--primary-color);
+}
+
 .close-button:hover svg:first-child {
     display: none;
 }
@@ -253,6 +320,10 @@ main {
 
 dialog {
     margin: auto;
+    border-radius: 30px;
+    border: 1px solid var(--soft-color);
+    box-shadow: 0 0 10px 5px var(--shadow-color);
+    background-color: var(--background-color);
 }
 
 .dialog-content {
@@ -301,6 +372,23 @@ form {
     letter-spacing: 2px;
 }
 
+form .title-name input,
+form .author-name input,
+form .page-num input {
+    border: 2px solid var(--theme-opp);
+    padding: 8px;
+    border-radius: 10px;
+    font-size: 1.05rem;
+    font-family: 'MADETOMMY-reg';
+    box-shadow: 2px 2px 10px 2px var(--shadow-color);
+    color: black;
+    letter-spacing: 1px;
+}
+
+form input:focus, form input:active {
+    outline: none;
+}
+
 .title-name, .author-name,
 .page-num {
     display: flex;
@@ -331,6 +419,7 @@ form {
     background-color: var(--accent-color);
     box-shadow: 0 0 8px 1px var(--shadow-color);
     transition: scale .2s;
+    border-radius: 10px;
 }
 
 .submit-btn button:hover {
@@ -338,6 +427,8 @@ form {
     scale: 1.1;
     cursor: pointer;
     box-shadow: 3px 3px 10px 1px var(--shadow-color);
+    background-color: var(--primary-color);
+    color: var(--background-color);
 }
 
 @media(max-width: 766px){

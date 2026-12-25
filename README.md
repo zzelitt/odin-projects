@@ -8,13 +8,23 @@ This repository will contain all my public project submissions as I work through
 
 ---
 
+### <br>JavaScript -
+
+- **Library**: [./library](https://zzelitt.github.io/odin-projects/library/index.html) <br>
+Webpage that has a space to add and display custom books and their status.<br>
+Made using JavaScript objects, DOM Manipulation, Events, etc.
+<br>
+
+---
+
 ### <br>Intermediate HTML & CSS -
 
 - **Dashboard** (CSS Grid): <br>
 **Live:** https://zzelitt.github.io/dashboard <br>
 **Repo:** [../dashboard](https://github.com/zzelitt/dashboard)
 
-- **sign-up form** (Forms): [./sign-up-form](https://zzelitt.github.io/odin-projects/sign-up-form/index.html)
+- **sign-up form** (Forms): [./sign-up-form](https://zzelitt.github.io/odin-projects/sign-up-form/index.html) <br>
+A Sign-Up mockup page made using HTML and CSS
 <br>
 
 ---
@@ -33,7 +43,7 @@ This repository will contain all my public project submissions as I work through
 Rock paper scissors game on a website.
 
 - **rooted.** (Flexbox - Landing Page): [./landing-page](https://zzelitt.github.io/odin-projects/landing-page/index.html) <br>
-Website Landing page that contains flexboxes.
+Website Landing page mockup that contains flexboxes.
 
 - **Recipes** (HTML Foundations & CSS Foundations): [./recipes](https://zzelitt.github.io/odin-projects/recipes/index.html) <br>
 A simple website with a homepage and several linked recipe pages.
@@ -42,5 +52,5 @@ A simple website with a homepage and several linked recipe pages.
 ---
 ---
 
-## Current course: <br> Intermediate HTML & CSS (Full Stack JavaScript)<br>
+## _Current course:_ JavaScript
 _More projects loading soon..._

@@ -46,17 +46,17 @@ function displayBooks(){
 
     const title = document.createElement("div");
     title.classList.add('book-title');
-    title.innerHTML = `<b>Title:</b> ${book.title}`
+    title.innerHTML = `${book.title}`
     div.appendChild(title);
 
     const author = document.createElement("div");
     author.classList.add('book-author');
-    author.innerHTML = `<b>Author:</b> ${book.author}`
+    author.innerHTML = `- by ${book.author}`
     div.appendChild(author);
 
     const pages = document.createElement("div");
     pages.classList.add('book-pages');
-    pages.innerHTML = `<b>Pages:</b> ${book.pages}`
+    pages.innerHTML = `- ${book.pages} pages`
     div.appendChild(pages);
 
     const actions = document.createElement("div");
@@ -76,7 +76,7 @@ function displayBooks(){
     bookStatus.dataset.index = i;
     if (myLibrary[i].read) {
       div.style.backgroundColor = "var(--ink-color)";
-      div.style.color = "var(--background-color)";
+      div.style.color = "var(--theme-rel)";
       bookStatus.classList.add('read');
       bookStatus.innerHTML = `
         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" height="24px" width="24px" fill="#e3e3e3">
